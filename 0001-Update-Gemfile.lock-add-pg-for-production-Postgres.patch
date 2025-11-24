@@ -1,0 +1,38 @@
+From 67da3864c0ad7061c332b358d606785156dd5016 Mon Sep 17 00:00:00 2001
+From: Ubuntu <ubuntu@ip-172-31-36-122.eu-north-1.compute.internal>
+Date: Mon, 24 Nov 2025 14:52:47 +0000
+Subject: [PATCH] Update Gemfile.lock: add pg for production Postgres
+
+---
+ Gemfile.lock | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+diff --git a/Gemfile.lock b/Gemfile.lock
+index 0ab75bd..ac6d8e2 100644
+--- a/Gemfile.lock
++++ b/Gemfile.lock
+@@ -221,6 +221,13 @@ GEM
+     parser (3.3.10.0)
+       ast (~> 2.4.1)
+       racc
++    pg (1.6.2)
++    pg (1.6.2-aarch64-linux)
++    pg (1.6.2-aarch64-linux-musl)
++    pg (1.6.2-arm64-darwin)
++    pg (1.6.2-x86_64-darwin)
++    pg (1.6.2-x86_64-linux)
++    pg (1.6.2-x86_64-linux-musl)
+     pp (0.6.3)
+       prettyprint
+     prettyprint (0.2.0)
+@@ -415,6 +422,7 @@ DEPENDENCIES
+   jbuilder
+   kamal
+   letter_opener
++  pg
+   propshaft
+   puma (>= 5.0)
+   rails (~> 8.1.1)
+-- 
+2.43.0
+

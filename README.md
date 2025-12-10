@@ -1,3 +1,6 @@
+<p align="center"> <img src="Blog.jpeg" alt="Blog header" width="800"/> </p>
+
+
 # Blog-My-Life
 
 A small Rails-based personal blog application with users, posts, comments, likes, messaging, and a contact form. Built for local development with simple file-based image uploads and optional client-side EmailJS integration for contact delivery.
